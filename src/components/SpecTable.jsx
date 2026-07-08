@@ -1,20 +1,13 @@
-// Табела со технички спецификации — 1px структурни линии, моно вредности
-export default function SpecTable({ caption, columns, rows, dark = true }) {
-  const border = dark ? 'border-white/10' : 'border-navy-900/15'
-  const headBg = dark ? 'bg-navy-800' : 'bg-navy-900'
-  const zebra = dark ? 'odd:bg-white/[0.02]' : 'odd:bg-navy-900/[0.03]'
+// Табела со технички податоци — светла, 1px линии, табеларни цифри
+export default function SpecTable({ caption, columns, rows }) {
   return (
-    <div className={`overflow-x-auto border ${border}`}>
+    <div className="overflow-x-auto border border-line bg-white">
       <table className="w-full min-w-[560px] border-collapse text-left text-sm">
         {caption && <caption className="sr-only">{caption}</caption>}
         <thead>
-          <tr className={headBg}>
+          <tr className="bg-green-900">
             {columns.map((c) => (
-              <th
-                key={c}
-                scope="col"
-                className={`tech-label border-b ${border} px-4 py-3 font-medium text-brand`}
-              >
+              <th key={c} scope="col" className="tech-label border-b border-line px-4 py-3 font-medium text-white">
                 {c}
               </th>
             ))}
@@ -22,14 +15,12 @@ export default function SpecTable({ caption, columns, rows, dark = true }) {
         </thead>
         <tbody>
           {rows.map((row, i) => (
-            <tr key={i} className={`${zebra} border-b last:border-b-0 ${border}`}>
+            <tr key={i} className="border-b border-line odd:bg-surface last:border-b-0">
               {row.map((cell, j) => (
                 <td
                   key={j}
                   className={`px-4 py-3 align-top ${
-                    j === 0
-                      ? `font-medium ${dark ? 'text-white' : 'text-navy-900'}`
-                      : `font-mono text-[13px] ${dark ? 'text-steel' : 'text-steel-dark'}`
+                    j === 0 ? 'font-medium text-green-950' : 'num text-[13px] text-muted'
                   }`}
                 >
                   {cell}

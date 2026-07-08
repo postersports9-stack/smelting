@@ -1,6 +1,6 @@
-// Регистрациски ознаки во аглите — blueprint мотив од логото
-export default function CornerTicks({ color = 'border-brand' }) {
-  const base = `pointer-events-none absolute h-3 w-3 ${color}`
+// Регистрациски ознаки во аглите на панел
+export default function CornerTicks({ color = 'border-green-600' }) {
+  const base = `pointer-events-none absolute z-10 h-3 w-3 ${color}`
   return (
     <>
       <span aria-hidden="true" className={`${base} left-0 top-0 border-l border-t`} />
