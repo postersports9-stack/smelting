@@ -5,7 +5,7 @@ import { useLang, useLocalePath } from '../i18n.jsx'
 
 const DEFAULTS = {
   mk: {
-    title: 'Треба ви понуда?',
+    title: 'Ви треба понуда?',
     text: 'Пратете список или нацрт. Одговараме за 48 часа.',
     button: 'Побарај понуда',
   },

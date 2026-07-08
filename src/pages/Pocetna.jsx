@@ -133,7 +133,6 @@ export default function Pocetna() {
                       {c.num}
                     </span>
                   </div>
-                  <p className="mt-2 text-sm text-muted">{c.short}</p>
                   <ul className="mt-4 flex flex-wrap gap-2">
                     {c.items.map((item) => (
                       <li key={item} className="tech-label border border-line bg-surface px-2.5 py-1 text-green-700">
